@@ -1,0 +1,19 @@
+.header {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #4CAF50; /* можно поменять цвет */
+  color: white;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 2em;
+}
+
+.header__subtitle {
+  margin: 10px 0 0 0;
+  font-size: 1em;
+}
